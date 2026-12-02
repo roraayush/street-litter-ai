@@ -1,0 +1,69 @@
+# Target classes are ordered exactly as they appear in YOLO labels.
+# Only exact TACO taxonomy names listed below are mapped. Edit this file to
+# change the taxonomy; ambiguous material or item labels remain excluded.
+classes:
+  - name: Plastic
+    taco_categories:
+      - Other plastic bottle
+      - Clear plastic bottle
+      - Plastic bottle cap
+      - Disposable plastic cup
+      - Other plastic cup
+      - Plastic lid
+      - Other plastic
+      - Plastic film
+      - Garbage bag
+      - Other plastic wrapper
+      - Single-use carrier bag
+      - Polypropylene bag
+      - Plastic glooves
+      - Plastic utensils
+      - Plastic straw
+      - Styrofoam piece
+      - Foam cup
+      - Foam food container
+      - Six pack rings
+      - Spread tub
+      - Tupperware
+      - Other plastic container
+  - name: Paper and Cardboard
+    taco_categories:
+      - Other carton
+      - Egg carton
+      - Drink carton
+      - Corrugated carton
+      - Meal carton
+      - Pizza box
+      - Paper cup
+      - Magazine paper
+      - Tissues
+      - Wrapping paper
+      - Normal paper
+      - Paper bag
+      - Paper straw
+  - name: Metal
+    taco_categories:
+      - Aluminium foil
+      - Metal bottle cap
+      - Food Can
+      - Drink can
+      - Metal lid
+      - Pop tab
+      - Scrap metal
+  - name: Glass
+    taco_categories:
+      - Glass bottle
+      - Broken glass
+      - Glass jar
+      - Glass cup
+  - name: Cigarette Waste
+    taco_categories:
+      - Cigarette
+  - name: Other Litter
+    taco_categories:
+      - Rope & strings
+      - Shoe
+      - Unlabeled litter
+      - Battery
+      - Food waste
+

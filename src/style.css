@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  --forest: #174b3b;
+  --green: #1f855e;
+  --mint: #e6f4ec;
+  --ink: #18231f;
+  --muted: #67746e;
+  --line: #e5ece8;
+}
+
+html, body, [class*="css"] {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+}
+
+.stApp { background: #f7faf8; }
+section[data-testid="stSidebar"] {
+  background: #f0f6f2;
+  border-right: 1px solid var(--line);
+}
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2 { color: var(--forest); }
+
+h1, h2, h3 { font-family: 'Manrope', sans-serif; color: var(--forest); }
+
+.hero {
+  background: linear-gradient(120deg, #143f33 0%, #1c6a4d 60%, #8ebd83 100%);
+  border-radius: 24px;
+  padding: 3.2rem 3.4rem;
+  color: white;
+  margin: .4rem 0 1.7rem 0;
+}
+.hero h1 { color: white; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.05; margin: .6rem 0; }
+.hero p { color: #e6f3eb; max-width: 730px; font-size: 1.08rem; }
+.eyebrow { color: #bde2c8; letter-spacing: .16em; font-size: .78rem; font-weight: 700; }
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.25rem 1.4rem;
+  min-height: 116px;
+  box-shadow: 0 8px 24px rgba(21, 69, 50, .045);
+}
+.card-label { color: var(--muted); font-size: .85rem; }
+.card-value { color: var(--forest); font: 800 1.75rem 'Manrope', sans-serif; margin-top: .35rem; }
+.soft-panel {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.35rem;
+}
+.section-note { color: var(--muted); font-size: .92rem; }
+.stButton > button[kind="primary"] { background: var(--green); border-color: var(--green); }
+.stButton > button { border-radius: 10px; }

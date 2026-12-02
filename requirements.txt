@@ -1,0 +1,19 @@
+# Install the platform-specific PyTorch wheel first when needed; see README.md.
+ultralytics==8.4.223
+faster-coco-eval==1.8.1
+torch==2.9.1
+torchvision==0.24.1
+opencv-python==4.14.0.94
+numpy==2.5.5
+pandas==2.3.3
+Pillow==12.3.0
+PyYAML==6.0.4
+streamlit==1.67.0
+streamlit-webrtc==0.79.1
+av==15.1.0
+plotly==6.9.0
+matplotlib==3.11.2
+folium==0.20.0
+streamlit-folium==0.28.1
+pytest==9.2.0
+

@@ -1,0 +1,35 @@
+project:
+  name: STREET LITTER AI
+  seed: 42
+paths:
+  raw_dataset: datasets/taco_raw
+  dataset: datasets/taco_yolo
+  annotations: datasets/taco_raw/annotations.json
+  model: models/best.pt
+  database: database/street_litter.db
+  captures: captures
+  reports: reports
+  runs: runs/detect
+dataset:
+  train_fraction: 0.7
+  val_fraction: 0.2
+  test_fraction: 0.1
+  min_examples_warning: 100
+training:
+  pretrained_model: models/yolo26n.pt
+  epochs: 80
+  imgsz: 640
+  batch_gpu: 8
+  batch_cpu: 2
+  workers: 4
+  patience: 20
+  confidence: 0.35
+  device: auto
+inference:
+  confidence: 0.35
+  imgsz: 640
+  tracker: bytetrack.yaml
+  model: models/best.pt
+app:
+  title: STREET LITTER AI
+  max_camera_fps: 20
